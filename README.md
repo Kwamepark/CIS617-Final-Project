@@ -11,13 +11,21 @@ The reviews contain numerical star ratings and written comments. The analysis us
 Executive summary of the analysis
 1. Data loading, cleaning, and descriptive statistics
 The notebook loads the Apify export, checks the data structure, removes records without written feedback for text-based analysis, and calculates descriptive statistics. It also examines rating counts, review length, and review timing.
+
 | Star rating | Reviews |
+
 |---|---:|
+
 | 1 star | 24 |
+
 | 2 stars | 13 |
+
 | 3 stars | 8 |
+
 | 4 stars | 11 |
+
 | 5 stars | 44 |
+
 | **Total** | **100** |
 
 Based on the rating groups used in the notebook, 37% of the sample is negative (1–2 stars), 8% is neutral (3 stars), and 55% is positive (4–5 stars). The sample average is 3.38 out of 5. This mix shows that many customers were satisfied, but a substantial minority reported poor experiences. For management, the negative reviews should be treated as a source of operational clues, not dismissed because the five-star group is the largest.
