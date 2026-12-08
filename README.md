@@ -14,8 +14,6 @@ The notebook loads the Apify export, checks the data structure, removes records 
 
 | Star rating | Reviews |
 
-|---|---:|
-
 | 1 star | 24 |
 
 | 2 stars | 13 |
