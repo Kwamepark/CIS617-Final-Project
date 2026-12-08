@@ -72,7 +72,7 @@ Operational recommendations
 5. Strengthen service consistency. Review low-rated comments for examples involving staff interactions, order handling, and customer recovery. Use them to guide coaching and service procedures.
 6. Create a recurring feedback dashboard. Track average rating, share of 1–2-star reviews, review volume, common topic mentions, sentiment distribution, and operational measures such as median wait time, on-time pickup rate, and order corrections.
 7. Use AI tools with human verification. Use summaries and RAG to help staff review feedback faster, but check generated summaries and every cited review before acting on an AI-generated claim.
-8. 
+   
 Conclusion
 The review sample shows a generally positive customer response, particularly around the dessert experience, but also a meaningful group of low ratings. Waiting/service speed and price/value appear as recurring themes in low-rated written feedback and deserve focused operational attention. The business should begin by measuring real wait times, improving customer communication, reviewing price transparency, and monitoring product and service consistency. It should then compare those operational measures with future review ratings and comments to determine whether changes improve the customer experience.
 
