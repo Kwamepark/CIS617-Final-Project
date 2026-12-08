@@ -55,7 +55,7 @@ The lab selects 20 reviews (10 high-rated and 10 low-rated when enough records a
 
 6. Retrieval-Augmented Generation (RAG)
    
-The Unit 7 notebook builds a retrieval workflow using review embeddings and a language model. It demonstrates a baseline answer without the review data, phrase-similarity comparisons, retrieval of the closest reviews, answers grounded in retrieved reviews, citation checks, and manager-style questions. All demonstration and test cells remain in the submitted notebook, including experiments that illustrate the limits of the method.
+The notebook on RAG builds a retrieval workflow using review embeddings and a language model. It demonstrates a baseline answer without the review data, phrase-similarity comparisons, retrieval of the closest reviews, answers grounded in retrieved reviews, citation checks, and manager-style questions. All demonstration and test cells remain in the submitted notebook, including experiments that illustrate the limits of the method.
 
 The business value of RAG is that a manager can ask natural-language questions and inspect the retrieved customer comments that informed an answer. It can help explore qualitative questions such as what customers say about a particular dessert, staff member, or service experience. However, the notebook also demonstrates why RAG should not be used as the source of exact counts. Answers can change when the number of retrieved reviews changes, a retrieved review may not support the generated claim, and a small retrieved subset does not represent the whole dataset. Keyword counts and statistical analysis are more appropriate for measuring how often a topic appears. RAG is best used as an exploratory assistant, with citations checked against the original reviews.
 
@@ -81,6 +81,7 @@ Operational recommendations
 7. Use AI tools with human verification. Use summaries and RAG to help staff review feedback faster, but check generated summaries and every cited review before acting on an AI-generated claim.
    
 Conclusion
+
 The review sample shows a generally positive customer response, particularly around the dessert experience, but also a meaningful group of low ratings. Waiting/service speed and price/value appear as recurring themes in low-rated written feedback and deserve focused operational attention. The business should begin by measuring real wait times, improving customer communication, reviewing price transparency, and monitoring product and service consistency. It should then compare those operational measures with future review ratings and comments to determine whether changes improve the customer experience.
 
 The analysis is limited by the sample size, the fact that only 86 of the 100 sampled reviews contained written feedback, keyword-based topic identification, and the known limitations of automated NLP and generative AI. The results are useful for identifying areas to investigate, but they do not replace direct operational measurement or ongoing customer feedback.
