@@ -6,6 +6,7 @@ Business description
 The project analyzes customer feedback about The Yard Milkshake Bar in Kansas City, Missouri. The Yard Milkshake Bar is a specialty dessert shop located in Kansas City's Power & Light District. Founded in 2017, the business is known for its oversized, creatively decorated milkshakes, ice cream, sundaes, and other sweet treats. 
 
 Dataset
+
 The primary dataset came from Google Maps reviews exported with the Apify Google Maps Reviews Scraper. The descriptive-analysis notebook documents a sample of 100 reviews, while the written-review analysis uses 86 reviews with text. The Google Maps listing was recorded as having a 3.4/5 rating and 279 reviews at the time of collection. The 100-review sample is not the full listing population, so results should be interpreted as sample findings rather than a census of every customer review.
 
 The reviews contain numerical star ratings and written comments. The analysis uses review identifiers, dates, star ratings, and review text where available. The sentiment, summarization, and RAG sections operate on the written-review dataset.
