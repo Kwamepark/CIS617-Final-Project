@@ -10,6 +10,7 @@ The primary dataset came from Google Maps reviews exported with the Apify Google
 The reviews contain numerical star ratings and written comments. The analysis uses review identifiers, dates, star ratings, and review text where available. The sentiment, summarization, and RAG sections operate on the written-review dataset.
 Executive summary of the analysis
 1. Data loading, cleaning, and descriptive statistics
+   
 The notebook loads the Apify export, checks the data structure, removes records without written feedback for text-based analysis, and calculates descriptive statistics. It also examines rating counts, review length, and review timing.
 
 | Star rating | Reviews |
